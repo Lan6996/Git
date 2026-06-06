@@ -1,0 +1,31 @@
+﻿# Keil MDK 生成文件
+*.uvoptx
+*.uvprojx.user
+*.htm
+*.lap
+*.lnp
+*.log
+*.plg
+
+# 编译输出
+Objects/
+Listings/
+DebugConfig/
+cortex3/
+startup_stm32f10x_cl.s
+startup_stm32f10x_hd.s
+startup_stm32f10x_hd_vl.s
+startup_stm32f10x_ld.s
+startup_stm32f10x_ld_vl.s
+startup_stm32f10x_md.s
+startup_stm32f10x_md_vl.s
+startup_stm32f10x_xl.s
+startup/
+
+# IDE 文件
+*.swp
+*.swo
+*.swo.*
+# VS Code
+.vscode/
+.DS_Store
